@@ -7,7 +7,7 @@ import NotFound from './components/404'
 
 const App = () => {
   return (
-    <div className='min-h-screen dark:bg-black px-5 md:px-10 lg:px-20 transition-all ease-in-out duration-300 pb-5'>
+    <div className='min-h-screen dark:bg-black bg-[#fefefa] px-5 md:px-10 lg:px-20 transition-all ease-in-out duration-300 pb-5'>
         <Navbar />
 
         <Routes>
